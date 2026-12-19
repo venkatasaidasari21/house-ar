@@ -1,14 +1,19 @@
 {
   "name": "house-ar",
   "version": "1.0.0",
-  "description": "",
+  "description": "Web-based augmented and virtual reality house paint preview platform",
   "main": "index.js",
   "type": "commonjs",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "prettier --check .",
     "format": "prettier --write ."
   },
-  "keywords": [],
+  "keywords": [
+    "augmented-reality",
+    "virtual-reality",
+    "paint-preview",
+    "webxr"
+  ],
   "author": "",
   "license": "ISC",
   "devDependencies": {
@@ -16,9 +21,7 @@
     "lint-staged": "^16.1.6",
     "prettier": "^3.6.2"
   },
-  
   "lint-staged": {
-  "*.{js,jsx,ts,tsx,json,css,md}": "prettier --write"
-}
-
+    "*.{js,jsx,ts,tsx,json,css,md}": "prettier --write"
+  }
 }
